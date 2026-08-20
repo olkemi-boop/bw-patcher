@@ -26,7 +26,7 @@ class Mi4Patcher(LKS32Patcher):
     def __init__(self, data):
         super().__init__(data)
         self.sig_branch_src = [0x20, 0x31, None, 0x72, 0x0F, None, None, 0x72]
-        self.sig_branch_dst = [0xF5, 0x31, 0x01, 0x83, 0x11, 0x48]
+        self.sig_branch_dst = [0xF5, 0x31, 0x01, 0x83, None, 0x48]
     
     def dashboard_max_speed(self, speed: float):
         assert 1.0 <= speed <= 29.6, "Speed must be between 1.0 and 29.6km/h"
